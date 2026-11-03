@@ -1,0 +1,121 @@
+{
+  "id": "A01",
+  "name": "对向动物＋共享物",
+  "english_name": "paired",
+  "family": "动物与角色组",
+  "render_key": "v2_paired",
+  "direction": "单向",
+  "products": [
+    "母婴",
+    "家纺",
+    "面料",
+    "壁纸",
+    "包装"
+  ],
+  "description": "同一组两只动物侧脸相向，围绕共享果实建立关系；组与组错落衔接。",
+  "must_keep": "保留两只动物的目光、耳朵轮廓与中间物；跨边复制整个关系组。",
+  "failure_conditions": "只镜像头像而忽略身体；共享物离开互动中心。",
+  "difference": "成对关系型配方，区别于把独立花朵换成动物。",
+  "tile": {
+    "width": 100,
+    "height": 100,
+    "coordinate_unit": "design_unit",
+    "rectangular_export": true,
+    "vectors_note": "矩形坐标周期；实际最小交付边长见本条检测记录",
+    "minimum_period_status": "待缩减检查"
+  },
+  "source_refs": [
+    "M2"
+  ],
+  "status": "待专业审阅",
+  "origin": "本项目原创结构示意，不复刻馆藏作品",
+  "validation": {
+    "geometry": "待本版实测",
+    "artwork": "未进行生图对照",
+    "print": "未打样"
+  },
+  "edition": "本轮深化",
+  "profile": "标准适配",
+  "minimum_basis": "以最小轴对齐四方平接矩形为交付；基于完整彩色结构而非单个图标",
+  "default_scale": 1.1703,
+  "measurement": {
+    "blank_percent": 51.93,
+    "resolution": [
+      360,
+      360
+    ],
+    "background_tolerance_rgb": 6,
+    "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+    "edge_ink_sample_counts": [
+      284,
+      284,
+      124,
+      122
+    ]
+  },
+  "canonical": {
+    "width": 100,
+    "height": 100,
+    "reduction_x": 1,
+    "reduction_y": 1,
+    "method": "完整彩色图形；轴向指定候选分母2、3、4、5、6、7、8、9、10、12的相位等价测试"
+  },
+  "period_evidence": {
+    "exact_grid": null,
+    "scope": "轴对齐矩形周期；斜向晶格原胞另论。矢量候选测试不构成任意实数位移的数学穷尽证明。",
+    "candidate_divisors": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ]
+  },
+  "verification": {
+    "repeat_raster_mean_channel_difference": 0,
+    "repeat_raster_size": [
+      192,
+      192
+    ],
+    "ui_rendered": true,
+    "independent_expert_review": false,
+    "production_sample": false
+  },
+  "design_cell": {
+    "width": 100,
+    "height": 100,
+    "coordinate_unit": "design_unit",
+    "rectangular_export": true,
+    "vectors_note": "矩形坐标周期；实际最小交付边长见本条检测记录",
+    "minimum_period_status": "待缩减检查"
+  },
+  "delivery_tile": {
+    "width": 100,
+    "height": 100,
+    "reduction_x": 1,
+    "reduction_y": 1,
+    "method": "完整彩色图形；轴向指定候选分母2、3、4、5、6、7、8、9、10、12的相位等价测试"
+  },
+  "assets": {
+    "tile_svg": "assets/tiles/A01.svg",
+    "preview_3x3_svg": "assets/previews/3x3/A01.svg",
+    "preview_6x6_svg": "assets/previews/6x6/A01.svg"
+  },
+  "source_records": [
+    {
+      "id": "M2",
+      "title": "The Met · 生命树两侧动物 52.20.10a,b",
+      "url": "https://www.metmuseum.org/art/collection/search/451090",
+      "scope": "观察成对动物与共享中心的关系；不把宗教或历史图像语义直接搬进婴童图案。",
+      "status": "馆藏原物条目",
+      "date": "2026-11-03"
+    }
+  ],
+  "kind": "four_way_repeat",
+  "proof_scope": "见period_evidence；数值候选测试不等于任意连续位移数学最小证明"
+}

@@ -1,0 +1,122 @@
+{
+  "id": "A03",
+  "name": "行进队列与停顿",
+  "english_name": "parade",
+  "family": "动物与角色组",
+  "render_key": "v2_parade",
+  "direction": "单向",
+  "products": [
+    "母婴",
+    "家纺",
+    "面料",
+    "壁纸",
+    "包装"
+  ],
+  "description": "动物沿错位行列行进，行内有小间隔，行间留呼吸。",
+  "must_keep": "鼻尾方向一致；步态与脚下承托稳定；不同体长必须留合理鼻尾间距。",
+  "failure_conditions": "动物鼻尖贴前一只尾部；行列之间形成过宽白沟。",
+  "difference": "通过身体朝向与行进路径形成连续阅读。",
+  "tile": {
+    "width": 100,
+    "height": 100,
+    "coordinate_unit": "design_unit",
+    "rectangular_export": true,
+    "vectors_note": "矩形坐标周期；实际最小交付边长见本条检测记录",
+    "minimum_period_status": "待缩减检查"
+  },
+  "source_refs": [
+    "M1"
+  ],
+  "status": "待专业审阅",
+  "origin": "本项目原创结构示意，不复刻馆藏作品",
+  "validation": {
+    "geometry": "待本版实测",
+    "artwork": "未进行生图对照",
+    "print": "未打样"
+  },
+  "edition": "本轮深化",
+  "profile": "研究参照",
+  "minimum_basis": "以最小轴对齐四方平接矩形为交付；基于完整彩色结构而非单个图标",
+  "default_scale": 1,
+  "measurement": {
+    "blank_percent": 57.78,
+    "resolution": [
+      360,
+      360
+    ],
+    "background_tolerance_rgb": 6,
+    "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+    "edge_ink_sample_counts": [
+      116,
+      116,
+      110,
+      110
+    ]
+  },
+  "canonical": {
+    "width": 100,
+    "height": 100,
+    "reduction_x": 1,
+    "reduction_y": 1,
+    "method": "完整彩色图形；轴向指定候选分母2、3、4、5、6、7、8、9、10、12的相位等价测试"
+  },
+  "period_evidence": {
+    "exact_grid": null,
+    "scope": "轴对齐矩形周期；斜向晶格原胞另论。矢量候选测试不构成任意实数位移的数学穷尽证明。",
+    "candidate_divisors": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ]
+  },
+  "exclude_reason": "队列头尾过近，出现黏连风险；留白面积合格不代表主体间距合格。",
+  "verification": {
+    "repeat_raster_mean_channel_difference": 0,
+    "repeat_raster_size": [
+      192,
+      192
+    ],
+    "ui_rendered": true,
+    "independent_expert_review": false,
+    "production_sample": false
+  },
+  "design_cell": {
+    "width": 100,
+    "height": 100,
+    "coordinate_unit": "design_unit",
+    "rectangular_export": true,
+    "vectors_note": "矩形坐标周期；实际最小交付边长见本条检测记录",
+    "minimum_period_status": "待缩减检查"
+  },
+  "delivery_tile": {
+    "width": 100,
+    "height": 100,
+    "reduction_x": 1,
+    "reduction_y": 1,
+    "method": "完整彩色图形；轴向指定候选分母2、3、4、5、6、7、8、9、10、12的相位等价测试"
+  },
+  "assets": {
+    "tile_svg": "assets/tiles/A03.svg",
+    "preview_3x3_svg": "assets/previews/3x3/A03.svg",
+    "preview_6x6_svg": "assets/previews/6x6/A03.svg"
+  },
+  "source_records": [
+    {
+      "id": "M1",
+      "title": "The Met · 象纹丝织物片段 96.14.171",
+      "url": "https://www.metmuseum.org/art/collection/search/65897",
+      "scope": "动物可作为有方向的独立重复基元；原物是历史织物，本版仅借鉴组织问题，未复制图形。",
+      "status": "馆藏原物条目",
+      "date": "2026-11-03"
+    }
+  ],
+  "kind": "four_way_repeat",
+  "proof_scope": "见period_evidence；数值候选测试不等于任意连续位移数学最小证明"
+}

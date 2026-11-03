@@ -1,0 +1,114 @@
+{
+  "id": "B02",
+  "name": "横向叙事带",
+  "family": "条带与路径",
+  "render_key": "hstripe",
+  "direction": "单向",
+  "products": [
+    "母婴",
+    "家纺",
+    "面料",
+    "包装"
+  ],
+  "description": "角色、场景或小物沿横向展开，上下由空隙分隔。",
+  "must_keep": "带内基线稳定；不要把整个无限图案变成封闭定位画。",
+  "failure_conditions": "一条场景无法跨左右接续；带间宽度漂移。",
+  "difference": "与纵向通条的实际阅读、裁剪和产品方向不同。",
+  "tile": {
+    "width": 100,
+    "height": 100,
+    "coordinate_unit": "design_unit",
+    "rectangular_export": true,
+    "vectors_note": "矩形周期；横向场景带",
+    "minimum_period_status": "未逐款证明数学最小周期；当前为可交付闭合周期"
+  },
+  "source_refs": [
+    "S4"
+  ],
+  "status": "待专业审阅",
+  "origin": "本项目原创结构示意；非品牌原图",
+  "validation": {
+    "geometry": "周期构造",
+    "artwork": "未进行生图对照",
+    "print": "未打样"
+  },
+  "english_name": "Horizontal scenic stripe",
+  "edition": "既有结构",
+  "profile": "研究参照",
+  "minimum_basis": "按轴向候选周期检测；以最终栅格复核为准",
+  "default_scale": 1,
+  "measurement": {
+    "blank_percent": 86.56,
+    "resolution": [
+      360,
+      360
+    ],
+    "background_tolerance_rgb": 6,
+    "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+    "edge_ink_sample_counts": [
+      12,
+      12,
+      0,
+      0
+    ]
+  },
+  "canonical": {
+    "width": 100,
+    "height": 100,
+    "coordinate_unit": "design_unit",
+    "rectangular_export": true,
+    "vectors_note": "矩形周期；横向场景带",
+    "minimum_period_status": "未逐款证明数学最小周期；当前为可交付闭合周期",
+    "method": "保留原设计周期；未证明最小性"
+  },
+  "period_evidence": {
+    "exact_grid": null,
+    "scope": "轴对齐矩形周期；斜向晶格原胞另论。矢量候选测试不构成任意实数位移的数学穷尽证明。",
+    "candidate_divisors": []
+  },
+  "exclude_reason": "保留原排版结构供研究；当前示意留白或最小周期未满足本轮默认要求，不直接当成标准成稿。",
+  "verification": {
+    "repeat_raster_mean_channel_difference": 0,
+    "repeat_raster_size": [
+      192,
+      192
+    ],
+    "ui_rendered": true,
+    "independent_expert_review": false,
+    "production_sample": false
+  },
+  "design_cell": {
+    "width": 100,
+    "height": 100,
+    "coordinate_unit": "design_unit",
+    "rectangular_export": true,
+    "vectors_note": "矩形周期；横向场景带",
+    "minimum_period_status": "未逐款证明数学最小周期；当前为可交付闭合周期"
+  },
+  "delivery_tile": {
+    "width": 100,
+    "height": 100,
+    "coordinate_unit": "design_unit",
+    "rectangular_export": true,
+    "vectors_note": "矩形周期；横向场景带",
+    "minimum_period_status": "未逐款证明数学最小周期；当前为可交付闭合周期",
+    "method": "保留原设计周期；未证明最小性"
+  },
+  "assets": {
+    "tile_svg": "assets/tiles/B02.svg",
+    "preview_3x3_svg": "assets/previews/3x3/B02.svg",
+    "preview_6x6_svg": "assets/previews/6x6/B02.svg"
+  },
+  "source_records": [
+    {
+      "id": "S4",
+      "title": "本项目 · 几何构造与产品适配",
+      "url": "",
+      "scope": "散点、条带、网架、花簇与场景的项目工作分类；坐标、路径与适配判断为自主设计，不冒充统一行业标准。",
+      "status": "设计推导／待专业审阅",
+      "date": "2026-11-03"
+    }
+  ],
+  "kind": "four_way_repeat",
+  "proof_scope": "见period_evidence；数值候选测试不等于任意连续位移数学最小证明"
+}

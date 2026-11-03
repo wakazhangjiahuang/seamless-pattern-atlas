@@ -1,0 +1,2128 @@
+{
+  "schema_version": "1.0",
+  "version": "2.0.0",
+  "records": [
+    {
+      "id": "R01",
+      "name": "正列平接",
+      "english_name": "Straight grid",
+      "family": "规则与晶格",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 92.22,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          81,
+          81,
+          0,
+          0
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/R01.svg",
+        "preview_3x3_svg": "assets/previews/3x3/R01.svg",
+        "preview_6x6_svg": "assets/previews/6x6/R01.svg"
+      },
+      "record_path": "data/records/R01.json"
+    },
+    {
+      "id": "R02",
+      "name": "半落错列",
+      "english_name": "Half-drop",
+      "family": "规则与晶格",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 92.06,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          82,
+          79,
+          57,
+          57
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/R02.svg",
+        "preview_3x3_svg": "assets/previews/3x3/R02.svg",
+        "preview_6x6_svg": "assets/previews/6x6/R02.svg"
+      },
+      "record_path": "data/records/R02.json"
+    },
+    {
+      "id": "R03",
+      "name": "半砖错行",
+      "english_name": "Half-brick",
+      "family": "规则与晶格",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 92.1,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          0,
+          0,
+          72,
+          72
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/R03.svg",
+        "preview_3x3_svg": "assets/previews/3x3/R03.svg",
+        "preview_6x6_svg": "assets/previews/6x6/R03.svg"
+      },
+      "record_path": "data/records/R03.json"
+    },
+    {
+      "id": "R04",
+      "name": "三分之一递降",
+      "english_name": "One-third drop",
+      "family": "规则与晶格",
+      "direction": "单向",
+      "products": [
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 91.92,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          85,
+          79,
+          36,
+          36
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/R04.svg",
+        "preview_3x3_svg": "assets/previews/3x3/R04.svg",
+        "preview_6x6_svg": "assets/previews/6x6/R04.svg"
+      },
+      "record_path": "data/records/R04.json"
+    },
+    {
+      "id": "R05",
+      "name": "双轴镜像组合",
+      "english_name": "Double-axis mirror",
+      "family": "规则与晶格",
+      "direction": "镜像",
+      "products": [
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 92.08,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          0,
+          0,
+          28,
+          28
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/R05.svg",
+        "preview_3x3_svg": "assets/previews/3x3/R05.svg",
+        "preview_6x6_svg": "assets/previews/6x6/R05.svg"
+      },
+      "record_path": "data/records/R05.json"
+    },
+    {
+      "id": "R06",
+      "name": "四向旋转组",
+      "english_name": "Quarter-turn group",
+      "family": "规则与晶格",
+      "direction": "四向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 92.01,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/R06.svg",
+        "preview_3x3_svg": "assets/previews/3x3/R06.svg",
+        "preview_6x6_svg": "assets/previews/6x6/R06.svg"
+      },
+      "record_path": "data/records/R06.json"
+    },
+    {
+      "id": "R07",
+      "name": "三角晶格布点",
+      "english_name": "Triangular lattice",
+      "family": "规则与晶格",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 90.93,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          78,
+          75,
+          75,
+          37
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/R07.svg",
+        "preview_3x3_svg": "assets/previews/3x3/R07.svg",
+        "preview_6x6_svg": "assets/previews/6x6/R07.svg"
+      },
+      "record_path": "data/records/R07.json"
+    },
+    {
+      "id": "O01",
+      "name": "同向均衡散点",
+      "english_name": "One-way scatter",
+      "family": "散点与簇群",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 87.17,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          0,
+          0,
+          40,
+          36
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/O01.svg",
+        "preview_3x3_svg": "assets/previews/3x3/O01.svg",
+        "preview_6x6_svg": "assets/previews/6x6/O01.svg"
+      },
+      "record_path": "data/records/O01.json"
+    },
+    {
+      "id": "O02",
+      "name": "正倒双向散点",
+      "english_name": "Two-way scatter",
+      "family": "散点与簇群",
+      "direction": "双向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 87.17,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          0,
+          0,
+          9,
+          4
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/O02.svg",
+        "preview_3x3_svg": "assets/previews/3x3/O02.svg",
+        "preview_6x6_svg": "assets/previews/6x6/O02.svg"
+      },
+      "record_path": "data/records/O02.json"
+    },
+    {
+      "id": "O03",
+      "name": "多向抛撒",
+      "english_name": "Multidirectional toss",
+      "family": "散点与簇群",
+      "direction": "多向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 86.98,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          34,
+          34,
+          0,
+          0
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/O03.svg",
+        "preview_3x3_svg": "assets/previews/3x3/O03.svg",
+        "preview_6x6_svg": "assets/previews/6x6/O03.svg"
+      },
+      "record_path": "data/records/O03.json"
+    },
+    {
+      "id": "O04",
+      "name": "主次两级散点",
+      "english_name": "Hierarchical scatter",
+      "family": "散点与簇群",
+      "direction": "多向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 86.54,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          101,
+          95,
+          54,
+          53
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/O04.svg",
+        "preview_3x3_svg": "assets/previews/3x3/O04.svg",
+        "preview_6x6_svg": "assets/previews/6x6/O04.svg"
+      },
+      "record_path": "data/records/O04.json"
+    },
+    {
+      "id": "O05",
+      "name": "疏朗小簇",
+      "english_name": "Spaced clusters",
+      "family": "散点与簇群",
+      "direction": "多向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 90.12,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          25,
+          25,
+          35,
+          30
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/O05.svg",
+        "preview_3x3_svg": "assets/previews/3x3/O05.svg",
+        "preview_6x6_svg": "assets/previews/6x6/O05.svg"
+      },
+      "record_path": "data/records/O05.json"
+    },
+    {
+      "id": "O06",
+      "name": "密排细碎花",
+      "english_name": "Ditsy floral",
+      "family": "散点与簇群",
+      "direction": "多向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 84.03,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          66,
+          63,
+          132,
+          125
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/O06.svg",
+        "preview_3x3_svg": "assets/previews/3x3/O06.svg",
+        "preview_6x6_svg": "assets/previews/6x6/O06.svg"
+      },
+      "record_path": "data/records/O06.json"
+    },
+    {
+      "id": "O07",
+      "name": "交叠满地",
+      "english_name": "Overlapping allover",
+      "family": "散点与簇群",
+      "direction": "多向",
+      "products": [
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 22.67,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          354,
+          352,
+          328,
+          328
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/O07.svg",
+        "preview_3x3_svg": "assets/previews/3x3/O07.svg",
+        "preview_6x6_svg": "assets/previews/6x6/O07.svg"
+      },
+      "record_path": "data/records/O07.json"
+    },
+    {
+      "id": "B01",
+      "name": "纵向通条",
+      "english_name": "Vertical stripe",
+      "family": "条带与路径",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 76.77,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          360,
+          0,
+          80,
+          80
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/B01.svg",
+        "preview_3x3_svg": "assets/previews/3x3/B01.svg",
+        "preview_6x6_svg": "assets/previews/6x6/B01.svg"
+      },
+      "record_path": "data/records/B01.json"
+    },
+    {
+      "id": "B02",
+      "name": "横向叙事带",
+      "english_name": "Horizontal scenic stripe",
+      "family": "条带与路径",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 86.56,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          12,
+          12,
+          0,
+          0
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/B02.svg",
+        "preview_3x3_svg": "assets/previews/3x3/B02.svg",
+        "preview_6x6_svg": "assets/previews/6x6/B02.svg"
+      },
+      "record_path": "data/records/B02.json"
+    },
+    {
+      "id": "B03",
+      "name": "斜向通道",
+      "english_name": "Diagonal layout",
+      "family": "条带与路径",
+      "direction": "斜向",
+      "products": [
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 92.94,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          10,
+          10,
+          38,
+          36
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/B03.svg",
+        "preview_3x3_svg": "assets/previews/3x3/B03.svg",
+        "preview_6x6_svg": "assets/previews/6x6/B03.svg"
+      },
+      "record_path": "data/records/B03.json"
+    },
+    {
+      "id": "B04",
+      "name": "折线人字节奏",
+      "english_name": "Chevron",
+      "family": "条带与路径",
+      "direction": "双向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 87.16,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          34,
+          34,
+          14,
+          8
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/B04.svg",
+        "preview_3x3_svg": "assets/previews/3x3/B04.svg",
+        "preview_6x6_svg": "assets/previews/6x6/B04.svg"
+      },
+      "record_path": "data/records/B04.json"
+    },
+    {
+      "id": "B05",
+      "name": "波浪飘带",
+      "english_name": "Wave stripe",
+      "family": "条带与路径",
+      "direction": "横向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 89.93,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          26,
+          26,
+          82,
+          76
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/B05.svg",
+        "preview_3x3_svg": "assets/previews/3x3/B05.svg",
+        "preview_6x6_svg": "assets/previews/6x6/B05.svg"
+      },
+      "record_path": "data/records/B05.json"
+    },
+    {
+      "id": "B06",
+      "name": "往复蜿蜒链",
+      "english_name": "Meandering chain",
+      "family": "条带与路径",
+      "direction": "路径",
+      "products": [
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 90.64,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          12,
+          12,
+          0,
+          0
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/B06.svg",
+        "preview_3x3_svg": "assets/previews/3x3/B06.svg",
+        "preview_6x6_svg": "assets/previews/6x6/B06.svg"
+      },
+      "record_path": "data/records/B06.json"
+    },
+    {
+      "id": "G01",
+      "name": "棋盘交替",
+      "english_name": "Checkerboard",
+      "family": "格架与镶嵌",
+      "direction": "双向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 45.12,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          180,
+          180,
+          180,
+          180
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/G01.svg",
+        "preview_3x3_svg": "assets/previews/3x3/G01.svg",
+        "preview_6x6_svg": "assets/previews/6x6/G01.svg"
+      },
+      "record_path": "data/records/G01.json"
+    },
+    {
+      "id": "G02",
+      "name": "维希交织格",
+      "english_name": "Gingham",
+      "family": "格架与镶嵌",
+      "direction": "双向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 25,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          360,
+          180,
+          360,
+          180
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/G02.svg",
+        "preview_3x3_svg": "assets/previews/3x3/G02.svg",
+        "preview_6x6_svg": "assets/previews/6x6/G02.svg"
+      },
+      "record_path": "data/records/G02.json"
+    },
+    {
+      "id": "G03",
+      "name": "菱形藤架",
+      "english_name": "Diamond trellis",
+      "family": "格架与镶嵌",
+      "direction": "网格",
+      "products": [
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 88.51,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          94,
+          93,
+          63,
+          63
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/G03.svg",
+        "preview_3x3_svg": "assets/previews/3x3/G03.svg",
+        "preview_6x6_svg": "assets/previews/6x6/G03.svg"
+      },
+      "record_path": "data/records/G03.json"
+    },
+    {
+      "id": "G04",
+      "name": "欧吉曲线网",
+      "english_name": "Ogee",
+      "family": "格架与镶嵌",
+      "direction": "单向",
+      "products": [
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 89.8,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          124,
+          124,
+          20,
+          20
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/G04.svg",
+        "preview_3x3_svg": "assets/previews/3x3/G04.svg",
+        "preview_6x6_svg": "assets/previews/6x6/G04.svg"
+      },
+      "record_path": "data/records/G04.json"
+    },
+    {
+      "id": "G05",
+      "name": "鳞叠扇贝网",
+      "english_name": "Scallop",
+      "family": "格架与镶嵌",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 83.43,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          138,
+          138,
+          100,
+          88
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/G05.svg",
+        "preview_3x3_svg": "assets/previews/3x3/G05.svg",
+        "preview_6x6_svg": "assets/previews/6x6/G05.svg"
+      },
+      "record_path": "data/records/G05.json"
+    },
+    {
+      "id": "G06",
+      "name": "六角蜂巢格",
+      "english_name": "Hexagonal honeycomb",
+      "family": "格架与镶嵌",
+      "direction": "网格",
+      "products": [
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 90.53,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          109,
+          113,
+          162,
+          162
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/G06.svg",
+        "preview_3x3_svg": "assets/previews/3x3/G06.svg",
+        "preview_6x6_svg": "assets/previews/6x6/G06.svg"
+      },
+      "record_path": "data/records/G06.json"
+    },
+    {
+      "id": "G07",
+      "name": "拼布分区",
+      "english_name": "Patchwork",
+      "family": "格架与镶嵌",
+      "direction": "多向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 20.94,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          218,
+          360,
+          360,
+          146
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/G07.svg",
+        "preview_3x3_svg": "assets/previews/3x3/G07.svg",
+        "preview_6x6_svg": "assets/previews/6x6/G07.svg"
+      },
+      "record_path": "data/records/G07.json"
+    },
+    {
+      "id": "F01",
+      "name": "勋章团花",
+      "english_name": "Medallion",
+      "family": "花簇与连续枝蔓",
+      "direction": "放射",
+      "products": [
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 87.56,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          10,
+          9,
+          10,
+          10
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/F01.svg",
+        "preview_3x3_svg": "assets/previews/3x3/F01.svg",
+        "preview_6x6_svg": "assets/previews/6x6/F01.svg"
+      },
+      "record_path": "data/records/F01.json"
+    },
+    {
+      "id": "F02",
+      "name": "对称大马士革式",
+      "english_name": "Damask-style ornament",
+      "family": "花簇与连续枝蔓",
+      "direction": "单向",
+      "products": [
+        "家纺",
+        "面料",
+        "壁纸"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 78.11,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          32,
+          32,
+          0,
+          0
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/F02.svg",
+        "preview_3x3_svg": "assets/previews/3x3/F02.svg",
+        "preview_6x6_svg": "assets/previews/6x6/F02.svg"
+      },
+      "record_path": "data/records/F02.json"
+    },
+    {
+      "id": "F03",
+      "name": "连续攀援藤蔓",
+      "english_name": "Trailing vine",
+      "family": "花簇与连续枝蔓",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 87.85,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          0,
+          0,
+          18,
+          18
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/F03.svg",
+        "preview_3x3_svg": "assets/previews/3x3/F03.svg",
+        "preview_6x6_svg": "assets/previews/6x6/F03.svg"
+      },
+      "record_path": "data/records/F03.json"
+    },
+    {
+      "id": "F04",
+      "name": "间隔小场景",
+      "english_name": "Scenic / toile-style layout",
+      "family": "花簇与连续枝蔓",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 87.98,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          8,
+          8,
+          0,
+          0
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/F04.svg",
+        "preview_3x3_svg": "assets/previews/3x3/F04.svg",
+        "preview_6x6_svg": "assets/previews/6x6/F04.svg"
+      },
+      "record_path": "data/records/F04.json"
+    },
+    {
+      "id": "E01",
+      "name": "单轴边饰带",
+      "english_name": "One-axis border",
+      "family": "边饰专项",
+      "direction": "横向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "one_axis_border",
+      "measurement": {
+        "blank_percent": 90.8,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          20,
+          20,
+          0,
+          0
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/E01.svg",
+        "preview_3x3_svg": "assets/previews/3x3/E01.svg",
+        "preview_6x6_svg": "assets/previews/6x6/E01.svg"
+      },
+      "record_path": "data/records/E01.json"
+    },
+    {
+      "id": "A01",
+      "name": "对向动物＋共享物",
+      "english_name": "paired",
+      "family": "动物与角色组",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 51.93,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          284,
+          284,
+          124,
+          122
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/A01.svg",
+        "preview_3x3_svg": "assets/previews/3x3/A01.svg",
+        "preview_6x6_svg": "assets/previews/6x6/A01.svg"
+      },
+      "record_path": "data/records/A01.json"
+    },
+    {
+      "id": "A02",
+      "name": "亲子大小组",
+      "english_name": "family",
+      "family": "动物与角色组",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 51.93,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          271,
+          272,
+          178,
+          176
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/A02.svg",
+        "preview_3x3_svg": "assets/previews/3x3/A02.svg",
+        "preview_6x6_svg": "assets/previews/6x6/A02.svg"
+      },
+      "record_path": "data/records/A02.json"
+    },
+    {
+      "id": "A03",
+      "name": "行进队列与停顿",
+      "english_name": "parade",
+      "family": "动物与角色组",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 57.78,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          116,
+          116,
+          110,
+          110
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/A03.svg",
+        "preview_3x3_svg": "assets/previews/3x3/A03.svg",
+        "preview_6x6_svg": "assets/previews/6x6/A03.svg"
+      },
+      "record_path": "data/records/A03.json"
+    },
+    {
+      "id": "A04",
+      "name": "多向动物头像",
+      "english_name": "faces",
+      "family": "动物与角色组",
+      "direction": "多向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 58.87,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          149,
+          148,
+          268,
+          270
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/A04.svg",
+        "preview_3x3_svg": "assets/previews/3x3/A04.svg",
+        "preview_6x6_svg": "assets/previews/6x6/A04.svg"
+      },
+      "record_path": "data/records/A04.json"
+    },
+    {
+      "id": "A05",
+      "name": "栖停动物与枝干",
+      "english_name": "perch",
+      "family": "动物与角色组",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 52.07,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          198,
+          198,
+          100,
+          96
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/A05.svg",
+        "preview_3x3_svg": "assets/previews/3x3/A05.svg",
+        "preview_6x6_svg": "assets/previews/6x6/A05.svg"
+      },
+      "record_path": "data/records/A05.json"
+    },
+    {
+      "id": "A06",
+      "name": "大体型与小陪衬",
+      "english_name": "scaleanimals",
+      "family": "动物与角色组",
+      "direction": "双向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 52.34,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          179,
+          176,
+          142,
+          101
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/A06.svg",
+        "preview_3x3_svg": "assets/previews/3x3/A06.svg",
+        "preview_6x6_svg": "assets/previews/6x6/A06.svg"
+      },
+      "record_path": "data/records/A06.json"
+    },
+    {
+      "id": "S01",
+      "name": "独立小景岛",
+      "english_name": "islands",
+      "family": "场景与空间组",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 52.17,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          121,
+          120,
+          158,
+          156
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/S01.svg",
+        "preview_3x3_svg": "assets/previews/3x3/S01.svg",
+        "preview_6x6_svg": "assets/previews/6x6/S01.svg"
+      },
+      "record_path": "data/records/S01.json"
+    },
+    {
+      "id": "S02",
+      "name": "共用地形串景",
+      "english_name": "terrain",
+      "family": "场景与空间组",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 51.78,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          53,
+          48,
+          124,
+          124
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/S02.svg",
+        "preview_3x3_svg": "assets/previews/3x3/S02.svg",
+        "preview_6x6_svg": "assets/previews/6x6/S02.svg"
+      },
+      "record_path": "data/records/S02.json"
+    },
+    {
+      "id": "S03",
+      "name": "水上／水下交替层",
+      "english_name": "marine",
+      "family": "场景与空间组",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 52.15,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          156,
+          154,
+          124,
+          120
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/S03.svg",
+        "preview_3x3_svg": "assets/previews/3x3/S03.svg",
+        "preview_6x6_svg": "assets/previews/6x6/S03.svg"
+      },
+      "record_path": "data/records/S03.json"
+    },
+    {
+      "id": "S04",
+      "name": "浮空载体与飞行间隙",
+      "english_name": "sky",
+      "family": "场景与空间组",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 51.68,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          287,
+          289,
+          222,
+          219
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/S04.svg",
+        "preview_3x3_svg": "assets/previews/3x3/S04.svg",
+        "preview_6x6_svg": "assets/previews/6x6/S04.svg"
+      },
+      "record_path": "data/records/S04.json"
+    },
+    {
+      "id": "S05",
+      "name": "道路网络与停靠点",
+      "english_name": "road",
+      "family": "场景与空间组",
+      "direction": "网络",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 58.76,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          64,
+          60,
+          123,
+          121
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/S05.svg",
+        "preview_3x3_svg": "assets/previews/3x3/S05.svg",
+        "preview_6x6_svg": "assets/previews/6x6/S05.svg"
+      },
+      "record_path": "data/records/S05.json"
+    },
+    {
+      "id": "S06",
+      "name": "开窗格内小景",
+      "english_name": "windows",
+      "family": "场景与空间组",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 47.68,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          194,
+          194,
+          160,
+          160
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/S06.svg",
+        "preview_3x3_svg": "assets/previews/3x3/S06.svg",
+        "preview_6x6_svg": "assets/previews/6x6/S06.svg"
+      },
+      "record_path": "data/records/S06.json"
+    },
+    {
+      "id": "N01",
+      "name": "实心圆点与错列",
+      "english_name": "dots",
+      "family": "几何与线性",
+      "direction": "无主方向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 53.86,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          196,
+          196,
+          196,
+          196
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/N01.svg",
+        "preview_3x3_svg": "assets/previews/3x3/N01.svg",
+        "preview_6x6_svg": "assets/previews/6x6/N01.svg"
+      },
+      "record_path": "data/records/N01.json"
+    },
+    {
+      "id": "N02",
+      "name": "软边块面互补",
+      "english_name": "blobs",
+      "family": "几何与线性",
+      "direction": "多向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 52.27,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          200,
+          200,
+          198,
+          198
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/N02.svg",
+        "preview_3x3_svg": "assets/previews/3x3/N02.svg",
+        "preview_6x6_svg": "assets/previews/6x6/N02.svg"
+      },
+      "record_path": "data/records/N02.json"
+    },
+    {
+      "id": "N03",
+      "name": "鱼骨折返斜纹",
+      "english_name": "herringbone",
+      "family": "几何与线性",
+      "direction": "双向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 50,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          180,
+          180,
+          180,
+          180
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/N03.svg",
+        "preview_3x3_svg": "assets/previews/3x3/N03.svg",
+        "preview_6x6_svg": "assets/previews/6x6/N03.svg"
+      },
+      "record_path": "data/records/N03.json"
+    },
+    {
+      "id": "N04",
+      "name": "犬牙格／千鸟格",
+      "english_name": "houndstooth",
+      "family": "几何与线性",
+      "direction": "双向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 50,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          270,
+          90,
+          270,
+          90
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/N04.svg",
+        "preview_3x3_svg": "assets/previews/3x3/N04.svg",
+        "preview_6x6_svg": "assets/previews/6x6/N04.svg"
+      },
+      "record_path": "data/records/N04.json"
+    },
+    {
+      "id": "N05",
+      "name": "篮织交替块",
+      "english_name": "basket",
+      "family": "几何与线性",
+      "direction": "双向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 50,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          270,
+          90,
+          270,
+          90
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/N05.svg",
+        "preview_3x3_svg": "assets/previews/3x3/N05.svg",
+        "preview_6x6_svg": "assets/previews/6x6/N05.svg"
+      },
+      "record_path": "data/records/N05.json"
+    },
+    {
+      "id": "N06",
+      "name": "菱格与斜向细线",
+      "english_name": "argyle",
+      "family": "几何与线性",
+      "direction": "双向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 50.78,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          16,
+          35,
+          16,
+          35
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/N06.svg",
+        "preview_3x3_svg": "assets/previews/3x3/N06.svg",
+        "preview_6x6_svg": "assets/previews/6x6/N06.svg"
+      },
+      "record_path": "data/records/N06.json"
+    },
+    {
+      "id": "N07",
+      "name": "四分弧拼接路径",
+      "english_name": "truchet",
+      "family": "几何与线性",
+      "direction": "网络",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 48.71,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          116,
+          116,
+          116,
+          116
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/N07.svg",
+        "preview_3x3_svg": "assets/previews/3x3/N07.svg",
+        "preview_6x6_svg": "assets/previews/6x6/N07.svg"
+      },
+      "record_path": "data/records/N07.json"
+    },
+    {
+      "id": "N08",
+      "name": "断续线束",
+      "english_name": "dash",
+      "family": "纹理与节奏",
+      "direction": "双向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 51.78,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          146,
+          146,
+          186,
+          186
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/N08.svg",
+        "preview_3x3_svg": "assets/previews/3x3/N08.svg",
+        "preview_6x6_svg": "assets/previews/6x6/N08.svg"
+      },
+      "record_path": "data/records/N08.json"
+    },
+    {
+      "id": "N09",
+      "name": "软斑点纹理",
+      "english_name": "speckle",
+      "family": "纹理与节奏",
+      "direction": "多向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "研究参照",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 54.42,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          195,
+          197,
+          273,
+          270
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/N09.svg",
+        "preview_3x3_svg": "assets/previews/3x3/N09.svg",
+        "preview_6x6_svg": "assets/previews/6x6/N09.svg"
+      },
+      "record_path": "data/records/N09.json"
+    },
+    {
+      "id": "N10",
+      "name": "絣感虚边菱形",
+      "english_name": "ikat",
+      "family": "纹理与节奏",
+      "direction": "双向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 59.21,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          343,
+          343,
+          290,
+          262
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/N10.svg",
+        "preview_3x3_svg": "assets/previews/3x3/N10.svg",
+        "preview_6x6_svg": "assets/previews/6x6/N10.svg"
+      },
+      "record_path": "data/records/N10.json"
+    },
+    {
+      "id": "T01",
+      "name": "费尔岛 OXO 印花转译",
+      "english_name": "fioxo",
+      "family": "传统纹样转译",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 50.07,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          160,
+          117,
+          228,
+          228
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/T01.svg",
+        "preview_3x3_svg": "assets/previews/3x3/T01.svg",
+        "preview_6x6_svg": "assets/previews/6x6/T01.svg"
+      },
+      "record_path": "data/records/T01.json"
+    },
+    {
+      "id": "T02",
+      "name": "费尔岛星形与窄纹带",
+      "english_name": "fistar",
+      "family": "传统纹样转译",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 47.43,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          92,
+          92,
+          90,
+          184
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/T02.svg",
+        "preview_3x3_svg": "assets/previews/3x3/T02.svg",
+        "preview_6x6_svg": "assets/previews/6x6/T02.svg"
+      },
+      "record_path": "data/records/T02.json"
+    },
+    {
+      "id": "T03",
+      "name": "动物提花感条带",
+      "english_name": "jacquardanimal",
+      "family": "传统纹样转译",
+      "direction": "单向",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 54.62,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          138,
+          48,
+          46,
+          360
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/T03.svg",
+        "preview_3x3_svg": "assets/previews/3x3/T03.svg",
+        "preview_6x6_svg": "assets/previews/6x6/T03.svg"
+      },
+      "record_path": "data/records/T03.json"
+    },
+    {
+      "id": "T04",
+      "name": "断线交叉网",
+      "english_name": "Broken cross lattice",
+      "family": "传统纹样转译",
+      "direction": "网络",
+      "products": [
+        "母婴",
+        "家纺",
+        "面料",
+        "壁纸",
+        "包装"
+      ],
+      "profile": "标准适配",
+      "kind": "four_way_repeat",
+      "measurement": {
+        "blank_percent": 50.19,
+        "resolution": [
+          360,
+          360
+        ],
+        "background_tolerance_rgb": 6,
+        "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+        "edge_ink_sample_counts": [
+          153,
+          151,
+          153,
+          151
+        ]
+      },
+      "assets": {
+        "tile_svg": "assets/tiles/T04.svg",
+        "preview_3x3_svg": "assets/previews/3x3/T04.svg",
+        "preview_6x6_svg": "assets/previews/6x6/T04.svg"
+      },
+      "record_path": "data/records/T04.json"
+    }
+  ]
+}

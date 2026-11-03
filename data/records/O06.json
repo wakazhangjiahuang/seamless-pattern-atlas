@@ -1,0 +1,114 @@
+{
+  "id": "O06",
+  "name": "密排细碎花",
+  "family": "散点与簇群",
+  "render_key": "ditsy",
+  "direction": "多向",
+  "products": [
+    "母婴",
+    "家纺",
+    "面料",
+    "包装"
+  ],
+  "description": "小尺度花叶铺满大部分画面，形成连续微纹理。",
+  "must_keep": "保留必要缝隙；按最终印刷尺度检查叶脉与小花是否糊成块。",
+  "failure_conditions": "机械网格感；微细间隙在印刷后闭合。",
+  "difference": "高密度可以成立；不把45%–60%留白强加给所有类别。",
+  "tile": {
+    "width": 100,
+    "height": 100,
+    "coordinate_unit": "design_unit",
+    "rectangular_export": true,
+    "vectors_note": "矩形周期；固定多组小花叶",
+    "minimum_period_status": "未逐款证明数学最小周期；当前为可交付闭合周期"
+  },
+  "source_refs": [
+    "S4"
+  ],
+  "status": "待专业审阅",
+  "origin": "本项目原创结构示意；非品牌原图",
+  "validation": {
+    "geometry": "周期构造",
+    "artwork": "未进行生图对照",
+    "print": "未打样"
+  },
+  "english_name": "Ditsy floral",
+  "edition": "既有结构",
+  "profile": "研究参照",
+  "minimum_basis": "按轴向候选周期检测；以最终栅格复核为准",
+  "exclude_reason": "细碎花与本轮避免复杂碎花的要求冲突",
+  "default_scale": 1,
+  "measurement": {
+    "blank_percent": 84.03,
+    "resolution": [
+      360,
+      360
+    ],
+    "background_tolerance_rgb": 6,
+    "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+    "edge_ink_sample_counts": [
+      66,
+      63,
+      132,
+      125
+    ]
+  },
+  "canonical": {
+    "width": 100,
+    "height": 100,
+    "coordinate_unit": "design_unit",
+    "rectangular_export": true,
+    "vectors_note": "矩形周期；固定多组小花叶",
+    "minimum_period_status": "未逐款证明数学最小周期；当前为可交付闭合周期",
+    "method": "保留原设计周期；未证明最小性"
+  },
+  "period_evidence": {
+    "exact_grid": null,
+    "scope": "轴对齐矩形周期；斜向晶格原胞另论。矢量候选测试不构成任意实数位移的数学穷尽证明。",
+    "candidate_divisors": []
+  },
+  "verification": {
+    "repeat_raster_mean_channel_difference": 0,
+    "repeat_raster_size": [
+      192,
+      192
+    ],
+    "ui_rendered": true,
+    "independent_expert_review": false,
+    "production_sample": false
+  },
+  "design_cell": {
+    "width": 100,
+    "height": 100,
+    "coordinate_unit": "design_unit",
+    "rectangular_export": true,
+    "vectors_note": "矩形周期；固定多组小花叶",
+    "minimum_period_status": "未逐款证明数学最小周期；当前为可交付闭合周期"
+  },
+  "delivery_tile": {
+    "width": 100,
+    "height": 100,
+    "coordinate_unit": "design_unit",
+    "rectangular_export": true,
+    "vectors_note": "矩形周期；固定多组小花叶",
+    "minimum_period_status": "未逐款证明数学最小周期；当前为可交付闭合周期",
+    "method": "保留原设计周期；未证明最小性"
+  },
+  "assets": {
+    "tile_svg": "assets/tiles/O06.svg",
+    "preview_3x3_svg": "assets/previews/3x3/O06.svg",
+    "preview_6x6_svg": "assets/previews/6x6/O06.svg"
+  },
+  "source_records": [
+    {
+      "id": "S4",
+      "title": "本项目 · 几何构造与产品适配",
+      "url": "",
+      "scope": "散点、条带、网架、花簇与场景的项目工作分类；坐标、路径与适配判断为自主设计，不冒充统一行业标准。",
+      "status": "设计推导／待专业审阅",
+      "date": "2026-11-03"
+    }
+  ],
+  "kind": "four_way_repeat",
+  "proof_scope": "见period_evidence；数值候选测试不等于任意连续位移数学最小证明"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "B01",
+  "name": "纵向通条",
+  "family": "条带与路径",
+  "render_key": "vstripe",
+  "direction": "单向",
+  "products": [
+    "母婴",
+    "家纺",
+    "面料",
+    "壁纸",
+    "包装"
+  ],
+  "description": "沿经向形成连续条带，条内组织花叶或几何点列。",
+  "must_keep": "条宽、条间距及纵向周期明确；装饰条带需核对纵向对花。",
+  "failure_conditions": "仅因有条纹就宣称任意对花；条内图形忽略上下接续。",
+  "difference": "纯实色直条与有图案的装饰通条对花条件不同。",
+  "tile": {
+    "width": 100,
+    "height": 100,
+    "coordinate_unit": "design_unit",
+    "rectangular_export": true,
+    "vectors_note": "矩形周期；纵向带状骨架",
+    "minimum_period_status": "未逐款证明数学最小周期；当前为可交付闭合周期"
+  },
+  "source_refs": [
+    "S2"
+  ],
+  "status": "待专业审阅",
+  "origin": "本项目原创结构示意；非品牌原图",
+  "validation": {
+    "geometry": "周期构造",
+    "artwork": "未进行生图对照",
+    "print": "未打样"
+  },
+  "english_name": "Vertical stripe",
+  "edition": "既有结构",
+  "profile": "研究参照",
+  "minimum_basis": "按轴向候选周期检测；以最终栅格复核为准",
+  "default_scale": 1,
+  "measurement": {
+    "blank_percent": 76.77,
+    "resolution": [
+      360,
+      360
+    ],
+    "background_tolerance_rgb": 6,
+    "scope": "默认配色与完整层；仅底色面积，不替代视觉审阅",
+    "edge_ink_sample_counts": [
+      360,
+      0,
+      80,
+      80
+    ]
+  },
+  "canonical": {
+    "width": 100,
+    "height": 100,
+    "coordinate_unit": "design_unit",
+    "rectangular_export": true,
+    "vectors_note": "矩形周期；纵向带状骨架",
+    "minimum_period_status": "未逐款证明数学最小周期；当前为可交付闭合周期",
+    "method": "保留原设计周期；未证明最小性"
+  },
+  "period_evidence": {
+    "exact_grid": null,
+    "scope": "轴对齐矩形周期；斜向晶格原胞另论。矢量候选测试不构成任意实数位移的数学穷尽证明。",
+    "candidate_divisors": []
+  },
+  "exclude_reason": "保留原排版结构供研究；当前示意留白或最小周期未满足本轮默认要求，不直接当成标准成稿。",
+  "verification": {
+    "repeat_raster_mean_channel_difference": 0,
+    "repeat_raster_size": [
+      192,
+      192
+    ],
+    "ui_rendered": true,
+    "independent_expert_review": false,
+    "production_sample": false
+  },
+  "design_cell": {
+    "width": 100,
+    "height": 100,
+    "coordinate_unit": "design_unit",
+    "rectangular_export": true,
+    "vectors_note": "矩形周期；纵向带状骨架",
+    "minimum_period_status": "未逐款证明数学最小周期；当前为可交付闭合周期"
+  },
+  "delivery_tile": {
+    "width": 100,
+    "height": 100,
+    "coordinate_unit": "design_unit",
+    "rectangular_export": true,
+    "vectors_note": "矩形周期；纵向带状骨架",
+    "minimum_period_status": "未逐款证明数学最小周期；当前为可交付闭合周期",
+    "method": "保留原设计周期；未证明最小性"
+  },
+  "assets": {
+    "tile_svg": "assets/tiles/B01.svg",
+    "preview_3x3_svg": "assets/previews/3x3/B01.svg",
+    "preview_6x6_svg": "assets/previews/6x6/B01.svg"
+  },
+  "source_records": [
+    {
+      "id": "S2",
+      "title": "Sanderson · Pattern matches",
+      "url": "https://www.sanderson.design/faqs",
+      "scope": "区分半落、直对花、任意对花。用途适配由本项目判断，不能替代产品施工说明。",
+      "status": "已核对原始资料",
+      "date": "2026-11-03"
+    }
+  ],
+  "kind": "four_way_repeat",
+  "proof_scope": "见period_evidence；数值候选测试不等于任意连续位移数学最小证明"
+}
