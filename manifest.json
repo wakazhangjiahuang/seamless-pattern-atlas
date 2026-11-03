@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "package_version": "2.0.0",
+  "repository_name": "seamless-pattern-atlas",
+  "entry_html": "Seamless_Pattern_Studio.html",
+  "index": "data/index.json",
+  "full_data": "data/seamless-layouts.v2.json",
+  "record_path_template": "data/records/{id}.json",
+  "sources": "data/sources.json",
+  "skill_integration": "docs/SKILL_INTEGRATION.md",
+  "target_skill": "create-seamless-pattern-series-v3",
+  "counts": {
+    "records": 58,
+    "default_eligible": 22,
+    "reference": 36
+  },
+  "status": "static_assets_ready_not_connected",
+  "constraints": {
+    "negative_space": [
+      45,
+      60
+    ],
+    "density": "中等",
+    "tile": "单张最小轴对齐矩形重复单元",
+    "edges": "左右同Y、上下同X、四角双向续接；不留安全白边",
+    "no": [
+      "随机截断",
+      "错位接缝",
+      "边缘缺失",
+      "拥挤堆叠",
+      "背景填满"
+    ]
+  },
+  "source_html_sha256": "17e95470d057b63d566afe7ec3989519b84c531231a322852146f561ed50c78b"
+}
